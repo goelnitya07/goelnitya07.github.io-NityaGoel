@@ -12,7 +12,7 @@ My interests lie across Artificial Intelligence, Machine Learning, software deve
 
 **A little space on the internet to share what I build, explore, and learn.**
 
-🌐 **[Explore My Personal Portfolio](https://goelnitya07.github.io/nitya-portfolio/)**
+🌐 **[Explore My Personal Portfolio](https://goelnitya07.github.io/NityaGoel/)**
 
 The portfolio brings together my projects, technical interests, academic journey, experiences, and achievements.
 
@@ -76,7 +76,7 @@ I've also been involved in Model United Nations, student initiatives, and compet
 
 I'm always happy to connect, exchange ideas, and explore interesting projects.
 
-- 🌐 [Personal Portfolio](https://goelnitya07.github.io/nitya-portfolio/)
+- 🌐 [Personal Portfolio](https://goelnitya07.github.io/NityaGoel/)
 - 💻 [GitHub](https://github.com/goelnitya07)
 - 💼 [LinkedIn](https://www.linkedin.com/in/goelnitya07/)
 - ✉️ [Email](mailto:nityagoel07@gmail.com)
