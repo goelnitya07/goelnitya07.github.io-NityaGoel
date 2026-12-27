@@ -1,34 +1,87 @@
-# Nitya Goel — Personal Portfolio
+# Hi, I'm Nitya Goel. 👋
 
-A responsive, single-page personal portfolio built with plain HTML, CSS and vanilla JavaScript. Project cards open accessible detail dialogs, and verified public repositories are linked directly from those dialogs. No build tools or package installation are required.
+### I learn by building.
 
-## Run it locally
+I'm a Computer Science undergraduate at **Symbiosis Institute of Technology, Pune**, interested in exploring how technology can solve real-world problems.
 
-1. Unzip the folder.
-2. Open `index.html` in Chrome, Edge or Firefox.
-3. For a local development server, open the folder in VS Code and use the **Live Server** extension, or run `python -m http.server 8000` from this folder and visit `http://localhost:8000`.
+My interests lie across Artificial Intelligence, Machine Learning, software development, and intelligent systems. I enjoy experimenting with ideas, building projects, collaborating with people, and learning something new with every experience.
 
-## Project interactions
+---
 
-- Select a project card to open its detail panel.
-- Use Enter or Space when a project card has keyboard focus.
-- Close a detail panel with the close button, Escape, the dimmed backdrop, or the Back to portfolio control.
-- Use the GitHub action in the detail panel to open the matching public repository where one has been confirmed.
+## ✦ My Portfolio
 
-## Before the interview
+**A little space on the internet to share what I build, explore, and learn.**
 
-- Open the portfolio and test each project card and category filter.
-- Check the GitHub repositories and confirm each project's current implementation and your contribution.
-- The repository READMEs currently describe the Research Paper Assistant as a local Ollama/Qwen3 + FAISS pipeline, while the repository's short About description mentions Gemini. Confirm which version you want to discuss before the interview and align the README/project description accordingly.
-- The Fake News Detector README reports approximately 98% test accuracy. Be ready to explain the dataset, train/test split, evaluation metric and how you obtained that figure.
-- Only describe demos as live if you have deployed them. The linked GitHub actions open source repositories, not hosted app demos.
+🌐 **[Explore My Personal Portfolio](https://goelnitya07.github.io/nitya-portfolio/)**
 
-## Publish with GitHub Pages
+The portfolio brings together my projects, technical interests, academic journey, experiences, and achievements.
 
-1. Create a public repository named `goelnitya07.github.io` (if the name is available), or use an existing personal-site repository.
-2. Upload the contents of this folder — `index.html`, `styles.css`, `script.js` and `README.md` — to the repository root.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**, choose `main` and `/ (root)`, then save.
-5. GitHub Pages will show the published URL in the Pages section once deployment is complete.
+---
 
-The page uses Google Fonts when an internet connection is available and falls back to system fonts otherwise.
+## About Me
+
+- 🎓 B.Tech in Computer Science Engineering at Symbiosis Institute of Technology, Pune.
+- 🤖 Interested in Artificial Intelligence, Machine Learning, NLP, and Computer Vision.
+- 💻 Exploring software development and building practical applications.
+- 🔬 Research Intern at Symbiosis Centre for Applied Artificial Intelligence (SCAAI).
+- 👩‍💻 Technical Executive at CodeX, SIT Pune.
+- 🏆 First Place at the PuneSymbi Hackathon.
+- 🌱 Open-source contributor at GirlScript Summer of Code.
+
+I believe the best way to learn technology is to experiment with it, build things, and understand how they work.
+
+---
+
+## Selected Projects
+
+| Project | What it explores |
+|---|---|
+| **Research Paper Assistant** | A RAG-based system for context-aware question answering from research PDFs. |
+| **Image Caption Generator** | Vision-language models for automatic image caption generation. |
+| **Fake News Classification** | Machine learning-based text classification using Logistic Regression. |
+| **AirDesk** | An AR-based wearable concept for portable multi-screen computing using 5G. |
+| **MeshAlert** | An ongoing team project exploring emergency communication using mobile software and IoT hardware. |
+| **LumiLamps** | An IoT-based smart street lighting prototype. |
+| **SmartSkin** | An intelligent sensor-based system exploring predictive maintenance for industrial machinery. |
+
+Explore individual projects and their available source code through my [GitHub profile](https://github.com/goelnitya07).
+
+---
+
+## Tech Stack & Interests
+
+**Languages**
+
+Python · C++ · Java · C · Rust · SQL
+
+**AI / Machine Learning**
+
+PyTorch · Scikit-learn · OpenCV · Pandas · NumPy · NLP · RAG · Computer Vision
+
+**Tools & Platforms**
+
+Git · GitHub · Linux · MySQL · VS Code · Streamlit
+
+---
+
+## Beyond Code
+
+Outside technical projects, I enjoy taking up leadership responsibilities, participating in hackathons, writing, and collaborating with different teams.
+
+I've also been involved in Model United Nations, student initiatives, and competitive Taekwondo.
+
+---
+
+## Let's Connect
+
+I'm always happy to connect, exchange ideas, and explore interesting projects.
+
+- 🌐 [Personal Portfolio](https://goelnitya07.github.io/nitya-portfolio/)
+- 💻 [GitHub](https://github.com/goelnitya07)
+- 💼 [LinkedIn](https://www.linkedin.com/in/goelnitya07/)
+- ✉️ [Email](mailto:nityagoel07@gmail.com)
+
+---
+
+*Curious mind. Constant learning. Always building something.* 
+
